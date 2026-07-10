@@ -1,3 +1,9 @@
+HumanaEthica LEIC-A project!
+This project was part of a Software Engineering course I did at IST.
+The objective of the course was to expose students to backend and frontend development,
+using SCRUM Agile methodologies, as well as an introduction to CI/CD techinques.
+
+
 <h1 align="center">HumanaEthica</h1>
 
 <p align="center">
